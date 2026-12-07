@@ -40,5 +40,5 @@
 </p>
 
 <p>
-<a href="https://github.com/krepped/krepped"><img src="https://raw.githubusercontent.com/krepped/krepped/main/footer.svg" alt="Krep. Last refresh: 7 Dec, 09:21 CET. Netherlands: 6°C, overcast. Rebuilt every 3 hours by a GitHub Action." width="100%"></a>
+<a href="https://github.com/krepped/krepped"><img src="https://raw.githubusercontent.com/krepped/krepped/main/footer.svg" alt="Krep. Last refresh: 7 Dec, 23:53 CET. Netherlands: 4°C, light drizzle. Rebuilt every 3 hours by a GitHub Action." width="100%"></a>
 </p>
